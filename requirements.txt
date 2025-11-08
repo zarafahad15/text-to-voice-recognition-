@@ -1,0 +1,28 @@
+# ASR
+whisper                   # openai/whisper
+ffmpeg-python
+
+# TTS (Coqui TTS)
+TTS                       # coqui TTS
+
+# Speaker embeddings
+resemblyzer
+
+# ML & audio utils
+torch>=2.0.0
+torchaudio
+numpy
+librosa
+soundfile
+pydub
+
+# API & UI
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+
+# utilities
+uvicorn
+gunicorn
+aiofiles
